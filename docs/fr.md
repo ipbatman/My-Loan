@@ -45,5 +45,3 @@ Le 7 décembre 2026, aucun des 67 moteurs n’a signalé le fichier comme malvei
 - [VirusTotal – 0/67](https://www.virustotal.com/gui/file/d9e817d9460c852018533a5fa9a226c453ad701ed80bed136f5e8667627ee178?nocache=1)
 - APK: `my_loan.apk` · 1,256,736 bytes
 - SHA-256: `d9e817d9460c852018533a5fa9a226c453ad701ed80bed136f5e8667627ee178`
-
-[Télécharger l’APK](../my_loan.apk?raw=true)

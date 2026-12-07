@@ -46,4 +46,3 @@
 - APK: `my_loan.apk` · 1,256,736 bytes
 - SHA-256: `d9e817d9460c852018533a5fa9a226c453ad701ed80bed136f5e8667627ee178`
 
-[הורדת APK](../my_loan.apk?raw=true)
